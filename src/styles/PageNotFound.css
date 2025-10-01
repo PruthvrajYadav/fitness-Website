@@ -1,0 +1,75 @@
+/* Fullscreen container */
+.pnf {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100vh;
+	background: linear-gradient(135deg, #0a0a0a, #1c1c1c);
+	color: #fff;
+	text-align: center;
+	padding: 1rem;
+}
+
+/* Inner box */
+.pnf-content {
+	max-width: 600px;
+}
+
+/* Big 404 */
+.pnf-title {
+	font-size: 8rem;
+	font-weight: 900;
+	color: #ff2e63;     /* neon pink/red fitness vibe */
+	text-shadow: 0 0 20px rgba(255, 46, 99, 0.8), 0 0 40px rgba(255, 46, 99, 0.6);
+	margin: 0;
+}
+
+/* Heading */
+.pnf-heading {
+	font-size: 2rem;
+	margin: 1rem 0;
+	font-weight: 600;
+	color: #f9f9f9;
+}
+
+/* Small text */
+.pnf-text {
+	font-size: 1rem;
+	margin-bottom: 2rem;
+	color: #bbb;
+}
+
+/* Button */
+.pnf-btn {
+	display: inline-block;
+	padding: 0.75rem 1.5rem;
+	background: #ff2e63;
+	color: #fff;
+	text-decoration: none;
+	font-weight: 600;
+	border-radius: 30px;
+	transition: 0.3s ease;
+	box-shadow: 0 0 15px rgba(255, 46, 99, 0.6);
+}
+
+.pnf-btn:hover {
+	background: #ff4d79;
+	transform: scale(1.05);
+	box-shadow: 0 0 25px rgba(255, 46, 99, 0.8);
+}
+
+/* Responsive */
+@media (max-width:768px) {
+	.pnf-title {
+		font-size: 5rem;
+	}
+
+	.pnf-heading {
+		font-size: 1.5rem;
+	}
+
+	.pnf-text {
+		font-size: 0.9rem;
+	}
+
+}

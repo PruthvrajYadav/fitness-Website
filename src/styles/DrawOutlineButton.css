@@ -1,0 +1,85 @@
+.draw-btn {
+	position: relative;
+	padding: 12px 28px;
+	font-size: 18px;
+	font-weight: 600;
+	color: #fff;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	overflow: hidden;
+	transition: color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover text and box-shadow glow */
+/* .draw-btn:hover {
+	color: #ffffff;
+	box-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 40px #fff;
+} */
+/* Button text above lines */
+.draw-text {
+	position: relative;
+	z-index: 2;
+}
+
+/* Outline lines */
+.line {
+	position: absolute;
+	background: #ffffff;
+	transition: all 0.5s ease;
+}
+
+/* TOP */
+.line.top {
+	top: 0;
+	left: 0;
+	height: 2px;
+	width: 0%;
+}
+
+.draw-btn:hover .line.top {
+	width: 100%;
+}
+
+/* RIGHT */
+.line.right {
+	top: 0;
+	right: 0;
+	width: 2px;
+	height: 0%;
+	transition-delay: 0.15s;
+}
+
+.draw-btn:hover .line.right {
+	height: 100%;
+}
+
+/* BOTTOM */
+.line.bottom {
+	bottom: 0;
+	right: 0;
+	height: 2px;
+	width: 0%;
+	transition-delay: 0.3s;
+}
+
+.draw-btn:hover .line.bottom {
+	width: 100%;
+}
+
+/* LEFT */
+.line.left {
+	bottom: 0;
+	left: 0;
+	width: 2px;
+	height: 0%;
+	transition-delay: 0.45s;
+}
+
+.draw-btn:hover .line.left {
+	height: 100%;
+}
+
+.draw-btn {
+	background-color: red;
+}

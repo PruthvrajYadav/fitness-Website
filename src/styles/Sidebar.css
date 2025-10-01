@@ -1,0 +1,102 @@
+/* Sidebar wrapper */
+.sidebar {
+	width: 100%;
+	max-width: 350px;
+	margin: 0 auto;
+	padding: 20px;
+	background: #fafafa;
+}
+
+/* Widgets */
+.single_sidebar_widget {
+	background: #fff;
+	padding: 20px;
+	margin-bottom: 25px;
+	border-radius: 10px;
+	box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.widget_title {
+	font-size: 20px;
+	font-weight: 600;
+	margin-bottom: 15px;
+	color: #2d2d2d;
+	border-bottom: 2px solid #eee;
+	padding-bottom: 8px;
+}
+
+/* Recent posts */
+.post_item {
+	display: flex;
+	align-items: center;
+	margin-bottom: 15px;
+}
+
+.post_item img {
+	width: 70px;
+	height: 70px;
+	border-radius: 8px;
+	object-fit: cover;
+	margin-right: 15px;
+}
+
+.post_item h3 {
+	font-size: 16px;
+	margin: 0;
+	color: #2d2d2d;
+	transition: color 0.3s;
+}
+
+.post_item h3:hover {
+	color: #007bff;
+}
+
+.post_item p {
+	font-size: 13px;
+	color: #888;
+	margin: 4px 0 0;
+}
+
+/* Tag cloud */
+.tag_cloud_widget .list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding-left: 0;
+	list-style: none;
+}
+
+.tag_cloud_widget .list li a {
+	display: inline-block;
+	padding: 6px 12px;
+	font-size: 14px;
+	background: #f1f1f1;
+	border-radius: 6px;
+	text-decoration: none;
+	color: #333;
+	transition: 0.3s;
+}
+
+.tag_cloud_widget .list li a:hover {
+	background: #007bff;
+	color: #fff;
+}
+
+/* Instagram feeds */
+.instagram_row {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 8px;
+	padding-left: 0;
+	list-style: none;
+}
+
+.instagram_row img {
+	width: 100%;
+	border-radius: 6px;
+	transition: transform 0.3s;
+}
+
+.instagram_row img:hover {
+	transform: scale(1.05);
+}
